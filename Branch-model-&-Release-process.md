@@ -4,10 +4,8 @@
 
 ### Develop/xxx
 
-We have several sub projects as a monorepo.
-Each project has little in common. So we use develop branch for each sub-project
-For example, if we are developing athena-analysis, main branch would be `develop/athena-analysis`
-Each tag is made in each develop branch.
+We have several sub projects as a monorepo. Each project has little in common. So we use develop branch for each sub-project.  
+For example, if we are developing athena-analysis, main branch would be `develop/athena-analysis`. Each tag is made in each develop branch.
 
 ### Master
 
